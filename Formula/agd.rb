@@ -1,8 +1,8 @@
 class Agd < Formula
   desc "Install, update and combine agentic setups from git repositories"
   homepage "https://github.com/Zejnilovic/agd"
-  url "https://github.com/Zejnilovic/agd/releases/download/v0.5.2/agd-0.5.2.tar.gz"
-  sha256 "f8c69e45a2b4db1aa7cd3deedbcbd2e81e1e9eec24a5888e60cfe11eaef50d7d"
+  url "https://github.com/Zejnilovic/agd/releases/download/v0.5.3/agd-0.5.3.tar.gz"
+  sha256 "28ede6ac663ffb924330d91afbc7cf28b0b4ef460942180b489034f37330e778"
   license "MIT"
 
   def install
